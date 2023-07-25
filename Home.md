@@ -1,3 +1,5 @@
+# Cheat Sheet
+
 * With no arguments specified, the compiler window displays the results of `--metal-ios`.
 * Shader target platform can be one of:
   * `--metal-desktop`
